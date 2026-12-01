@@ -1,0 +1,45 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.achtergrond-licht {
+    background-color: #eee;
+    padding: 30px 0;
+}
+
+.achtergrond-donker {
+    background-color: #bbb;
+    padding: 30px 0;
+}
+
+.achtergrond-wit {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 20px;
+}
+
+ul {
+    margin-bottom: 0;
+}
+
+img {
+    width: 100%;
+    border-radius: 3px;
+}
+
