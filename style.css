@@ -1,0 +1,51 @@
+
+/* Algemene instellingen */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigatie */
+.navbar {
+    width: 100%;
+    z-index: 10;
+}
+
+/* Banner */
+.hero {
+    height: 100vh;
+    width: 100%;
+
+    background-image: url("download (24).jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* Banner tekst */
+.hero-card {
+    background-color: rgba(0, 0, 0, 0.75);
+    color: white;
+
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Knop */
+.hero-card button {
+    margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+
+    .hero {
+        height: 70vh;
+    }
+
+    .hero-card {
+        margin: 15px !important;
+        padding: 15px;
+    }
+
+}
